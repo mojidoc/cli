@@ -1,7 +1,7 @@
 ---
 name: mojidoc-cli
 description: 通过 mojidoc-cli 命令行读写 AI笔记 mojidoc（喵记多）的空间 space、文档 doc 与待办提醒 remind。当用户需要浏览/创建/检索/导出在线笔记，将本地的文件上传到云盘/导入到知识库 或 创建/搜索待办提醒时使用。命令输出结构化 JSON envelope，可直接解析。mojidoc-cli 可以帮助用户创建/管理个人知识库，同时支持向量化召回。
-version: 0.1.2
+version: 0.1.3
 ---
 
 # Mojidoc-CLI
