@@ -1,0 +1,44 @@
+{
+  "name": "@mojidoc/cli",
+  "version": "0.1.2",
+  "description": "Mojidoc CLI — manage docs and reminders from the command line.",
+  "bin": {
+    "mojidoc-cli": "scripts/run.js"
+  },
+  "scripts": {
+    "build": "./build.sh",
+    "dist": "MOJIDOC_VERSION=\"$npm_package_version\" goreleaser release --snapshot --clean && node scripts/bake-install.js && bash scripts/build-skills-zip.sh",
+    "publish:psp-h5": "node scripts/sync-install-sh.js",
+    "publish:github": "./scripts/release-github.sh --skip-npm",
+    "publish:npmjs": "npm publish",
+    "publish:kcdn": "node scripts/publish-kcdn.js",
+    "postinstall": "node scripts/install.js"
+  },
+  "os": [
+    "darwin",
+    "linux",
+    "win32"
+  ],
+  "cpu": [
+    "x64",
+    "arm64"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mojidoc/cli.git"
+  },
+  "license": "MIT",
+  "files": [
+    "scripts/install.js",
+    "scripts/run.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}
